@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MD LABIB AMAN — Personal Website</title>
+  <meta name="description" content="Personal website of MD LABIB AMAN, HSC Batch 27 student at Cantonment Public School and College Saidpur. Mocked for the weight, called a failure — still unbothered." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#060D1A" />
+  <meta property="og:title" content="MD LABIB AMAN" />
+  <meta property="og:description" content="Student · HSC (Batch 27) — Mocked for the weight, called a failure — still unbothered." />
+  <meta property="og:type" content="profile" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-lang="both">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brandLink" aria-label="MD Labib Aman home">
+        <span class="brand-monogram" aria-hidden="true">LA</span>
+        <span class="brand-name">MD LABIB AMAN</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#about" class="nav-link" data-i18n="navAbout">About</a>
+        <a href="#education" class="nav-link" data-i18n="navEducation">Education</a>
+        <a href="#gallery" class="nav-link" data-i18n="navGallery">Gallery</a>
+        <a href="#contact" class="nav-link" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher" id="langSwitch">
+          <button type="button" class="lang-btn" data-set-lang="en" id="btnLangEn">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="bn" id="btnLangBn">বাংলা</button>
+          <button type="button" class="lang-btn active" data-set-lang="both" id="btnLangBoth">Both</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileNav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16" />
+            <path d="M4 12h16" />
+            <path d="M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="nav-mobile" id="mobileNav" aria-label="Mobile navigation" hidden>
+      <a href="#about" class="mobile-link" data-i18n="navAbout">About</a>
+      <a href="#education" class="mobile-link" data-i18n="navEducation">Education</a>
+      <a href="#gallery" class="mobile-link" data-i18n="navGallery">Gallery</a>
+      <a href="#contact" class="mobile-link" data-i18n="navContact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="hero-meta" data-i18n="heroRole">Student · HSC (Batch 27)</p>
+
+          <h1 class="hero-title">MD LABIB AMAN</h1>
+
+          <div class="hero-quote-wrap">
+            <blockquote class="hero-quote hero-quote-en">
+              “Mocked for the weight, called a failure — still unbothered.”
+            </blockquote>
+            <blockquote class="hero-quote hero-quote-bn" lang="bn">
+              “ওজন নিয়ে হাসাহাসি করেছে, ব্যর্থ বলে ডেকেছে — তবুও নির্বিকার।”
+            </blockquote>
+          </div>
+
+          <div class="hero-cta">
+            <a href="https://wa.me/8801572945894" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="heroWhatsappBtn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2a9.89 9.89 0 0 0-8.44 15.05L2 22l5.1-1.56A9.9 9.9 0 1 0 12.04 2Zm5.78 14.02c-.24.67-1.4 1.29-1.93 1.37-.5.07-1.13.1-1.82-.11a16.6 16.6 0 0 1-1.66-.61c-2.92-1.26-4.82-4.2-4.97-4.4-.15-.2-1.19-1.58-1.19-3.02 0-1.44.75-2.14 1.02-2.43.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.59.82 2.04.89 2.19.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.3.76 1.26 1.64 2.04 1.13 1 2.08 1.32 2.38 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.15.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.34.07.12.07.7-.17 1.37Z"/>
+              </svg>
+              <span data-i18n="ctaWhatsapp">Chat on WhatsApp</span>
+            </a>
+            <a href="#contact" class="btn btn-secondary" id="heroContactBtn">
+              <span data-i18n="ctaContact">All Links &amp; Contact</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <button type="button" class="portrait-frame portrait-bw" data-lightbox-index="0" aria-label="Open full photo of MD Labib Aman">
+            <img src="assets/bw_field.jpg" alt="Black and white portrait of MD Labib Aman standing in an open field holding his glasses" />
+            <div class="portrait-caption">
+              <span class="caption-name">MD Labib Aman</span>
+              <span class="caption-tag" data-i18n="portraitSub">HSC · Batch 27</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="aboutKicker">01 · ABOUT</span>
+          <h2 class="section-title" data-i18n="aboutTitle">A little about me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-photo reveal">
+            <button type="button" class="media-btn" data-lightbox-index="1" aria-label="Open balcony portrait">
+              <img src="assets/balcony_front.jpg" alt="MD Labib Aman standing at a marble balcony in a black panjabi and grey jacket" loading="lazy" />
+            </button>
+          </div>
+
+          <div class="about-content reveal">
+            <div class="bio-stack">
+              <p class="bio-text bio-en">
+                I’m <strong>MD Labib Aman</strong>, currently studying in <strong>HSC (Batch 27)</strong> at <strong>Cantonment Public School and College Saidpur</strong>. People have had plenty to say — mocked the weight, called it failure — yet I choose to stay calm, focused, and completely unbothered, moving forward at my own pace.
+              </p>
+              <p class="bio-text bio-bn" lang="bn">
+                আমি <strong>মোঃ লাবিব আমান</strong>, বর্তমানে <strong>ক্যান্টনমেন্ট পাবলিক স্কুল অ্যান্ড কলেজ সৈয়দপুর</strong>-এ <strong>এইচএসসি (ব্যাচ ২৭)</strong>-এ পড়াশোনা করছি। মানুষের নানা কথা — ওজন নিয়ে হাসাহাসি কিংবা ব্যর্থ বলার চেষ্টা — কোনো কিছুই আমাকে থামাতে পারে না। শান্ত, মনোযোগী ও নির্বিকার থেকে নিজের গতিতেই এগিয়ে চলি।
+              </p>
+            </div>
+
+            <dl class="fact-list">
+              <div class="fact-row">
+                <dt data-i18n="factNameLabel">Full Name</dt>
+                <dd>MD LABIB AMAN</dd>
+              </div>
+              <div class="fact-row">
+                <dt data-i18n="factRoleLabel">Role</dt>
+                <dd data-i18n="factRoleValue">Student</dd>
+              </div>
+              <div class="fact-row">
+                <dt data-i18n="factEduLabel">Current Study</dt>
+                <dd data-i18n="factEduValue">HSC (Batch 27) · Class 11–12</dd>
+              </div>
+              <div class="fact-row">
+                <dt data-i18n="factPresentAddrLabel">Present Address</dt>
+                <dd class="addr-val">
+                  <span data-i18n="factPresentAddrValue">Alpha Kutir Mess, MasterPara, Cantt. Public, Saidpur, Nilphamari</span>
+                  <button type="button" class="inline-copy copy-trigger" data-copy="Alpha Kutir Mess, MasterPara, Cantt. Public, Saidpur, Nilphamari" aria-label="Copy present address">
+                    <span data-i18n="copyLabel">Copy</span>
+                  </button>
+                </dd>
+              </div>
+              <div class="fact-row">
+                <dt data-i18n="factPermAddrLabel">Permanent Address</dt>
+                <dd class="addr-val">
+                  <span data-i18n="factPermAddrValue">Kalupir Bazaar, Pirganj, Thakurgaon</span>
+                  <button type="button" class="inline-copy copy-trigger" data-copy="Kalupir Bazaar, Pirganj, Thakurgaon" aria-label="Copy permanent address">
+                    <span data-i18n="copyLabel">Copy</span>
+                  </button>
+                </dd>
+              </div>
+              <div class="fact-row">
+                <dt data-i18n="factMindsetLabel">Mindset</dt>
+                <dd data-i18n="factMindsetValue">Still unbothered</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section section-tinted" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="eduKicker">02 · EDUCATION</span>
+          <h2 class="section-title" data-i18n="eduTitle">Academic background</h2>
+          <p class="section-sub" data-i18n="eduSub">Where I study now and where I studied before.</p>
+        </div>
+
+        <ol class="edu-timeline">
+          <li class="edu-item edu-current reveal">
+            <span class="edu-dot" aria-hidden="true"></span>
+            <div class="edu-card">
+              <div class="edu-card-top">
+                <span class="edu-stage" data-i18n="eduCollegeStage">College</span>
+                <span class="edu-status" data-i18n="eduBadge">Currently Studying</span>
+              </div>
+              <h3 class="edu-school">Cantonment Public School and College Saidpur</h3>
+              <p class="edu-meta" data-i18n="eduCollegeMeta">Class 11–12 · HSC Batch 27</p>
+            </div>
+          </li>
+
+          <li class="edu-item reveal">
+            <span class="edu-dot" aria-hidden="true"></span>
+            <div class="edu-card">
+              <div class="edu-card-top">
+                <span class="edu-stage" data-i18n="eduHighStage">High School</span>
+                <span class="edu-batch-tag">SSC ’25</span>
+              </div>
+              <h3 class="edu-school">Nurul-Hasna Cadet School (Vadua High School)</h3>
+              <p class="edu-meta" data-i18n="eduHighMeta">Class 5–10 · SSC Batch 25</p>
+            </div>
+          </li>
+
+          <li class="edu-item reveal">
+            <span class="edu-dot" aria-hidden="true"></span>
+            <div class="edu-card">
+              <div class="edu-card-top">
+                <span class="edu-stage" data-i18n="eduPrimaryStage">Primary School</span>
+              </div>
+              <h3 class="edu-school">Kalupir Ideal KG School</h3>
+              <p class="edu-meta" data-i18n="eduPrimaryMeta">Class 1–5</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="galleryKicker">03 · GALLERY</span>
+          <h2 class="section-title" data-i18n="galleryTitle">Moments &amp; portraits</h2>
+          <p class="section-sub" data-i18n="gallerySub">Tap any photo to view it full size.</p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <button type="button" class="gallery-item item-wide reveal" data-lightbox-index="2" aria-label="View photo: By the lotus pond">
+            <img src="assets/bike_pond.jpg" alt="MD Labib Aman sitting on a blue Yamaha motorcycle by a lotus pond" loading="lazy" />
+            <span class="gallery-overlay">
+              <span class="gallery-cap-title" data-i18n="cap2">By the lotus pond</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item reveal" data-lightbox-index="3" aria-label="View photo: On the open road">
+            <img src="assets/road_walk.jpg" alt="MD Labib Aman walking along a quiet rural road wearing a black hoodie and shawl" loading="lazy" />
+            <span class="gallery-overlay">
+              <span class="gallery-cap-title" data-i18n="cap3">On the open road</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item reveal" data-lightbox-index="4" aria-label="View photo: Side profile">
+            <img src="assets/balcony_side.jpg" alt="Side profile of MD Labib Aman at a white marble balcony" loading="lazy" />
+            <span class="gallery-overlay">
+              <span class="gallery-cap-title" data-i18n="cap4">Sunlight &amp; calm</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item reveal" data-lightbox-index="5" aria-label="View photo: Under the trees">
+            <img src="assets/forest_front.jpg" alt="MD Labib Aman outdoors surrounded by green trees" loading="lazy" />
+            <span class="gallery-overlay">
+              <span class="gallery-cap-title" data-i18n="cap5">Under the trees</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item reveal" data-lightbox-index="6" aria-label="View photo: Outdoor portrait">
+            <img src="assets/hero_portrait.jpg" alt="Outdoor portrait of MD Labib Aman wearing glasses and a grey jacket" loading="lazy" />
+            <span class="gallery-overlay">
+              <span class="gallery-cap-title" data-i18n="cap6">Outdoor portrait</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-tinted" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="contactKicker">04 · CONTACT</span>
+          <h2 class="section-title" data-i18n="contactTitle">Let’s connect</h2>
+          <p class="section-sub" data-i18n="contactSub">Reach out directly via phone, WhatsApp, or social profiles.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Contact -->
+          <div class="contact-group reveal">
+            <h3 class="group-heading" data-i18n="directHeading">Phone &amp; WhatsApp</h3>
+
+            <div class="contact-card">
+              <div class="contact-card-top">
+                <div class="contact-icon-wrap" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div class="contact-info">
+                  <span class="contact-label" data-i18n="phone1Label">Primary Phone</span>
+                  <a href="tel:+8801342158321" class="contact-value">01342158321</a>
+                </div>
+              </div>
+              <div class="contact-actions">
+                <a href="tel:+8801342158321" class="chip-btn chip-primary" id="callMainBtn">
+                  <span data-i18n="callBtn">Call</span>
+                </a>
+                <button type="button" class="chip-btn copy-trigger" data-copy="01342158321" id="copyMainBtn">
+                  <span data-i18n="copyLabel">Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-top">
+                <div class="contact-icon-wrap" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div class="contact-info">
+                  <span class="contact-label" data-i18n="phone2Label">Secondary Phone &amp; WhatsApp</span>
+                  <a href="tel:+8801572945894" class="contact-value">01572945894</a>
+                </div>
+              </div>
+              <div class="contact-actions">
+                <a href="tel:+8801572945894" class="chip-btn chip-primary" id="callSecBtn">
+                  <span data-i18n="callBtn">Call</span>
+                </a>
+                <a href="https://wa.me/8801572945894" target="_blank" rel="noopener noreferrer" class="chip-btn chip-whatsapp" id="waSecBtn">
+                  <span>WhatsApp</span>
+                </a>
+                <button type="button" class="chip-btn copy-trigger" data-copy="01572945894" id="copySecBtn">
+                  <span data-i18n="copyLabel">Copy</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Profiles -->
+          <div class="contact-group reveal">
+            <h3 class="group-heading" data-i18n="socialHeading">Social Profiles</h3>
+
+            <a href="https://www.facebook.com/thelabibaman" target="_blank" rel="noopener noreferrer" class="social-row" id="socialFbMain">
+              <span class="social-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.6c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.3v3.2h2.8V22h3.4Z"/>
+                </svg>
+              </span>
+              <span class="social-meta">
+                <span class="social-name" data-i18n="fb1Title">Facebook (Main)</span>
+                <span class="social-handle">facebook.com/thelabibaman</span>
+              </span>
+              <span class="social-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+                </svg>
+              </span>
+            </a>
+
+            <a href="https://www.facebook.com/share/18NXXupSK9/" target="_blank" rel="noopener noreferrer" class="social-row" id="socialFb2">
+              <span class="social-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.6c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.3v3.2h2.8V22h3.4Z"/>
+                </svg>
+              </span>
+              <span class="social-meta">
+                <span class="social-name" data-i18n="fb2Title">Facebook (Secondary)</span>
+                <span class="social-handle">facebook.com/share/18NXXupSK9</span>
+              </span>
+              <span class="social-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+                </svg>
+              </span>
+            </a>
+
+            <a href="https://www.instagram.com/labii1b?knvt=bDl2OTIwM2h1bmZq" target="_blank" rel="noopener noreferrer" class="social-row" id="socialIg">
+              <span class="social-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+              </span>
+              <span class="social-meta">
+                <span class="social-name">Instagram</span>
+                <span class="social-handle">instagram.com/labii1b</span>
+              </span>
+              <span class="social-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-name">MD LABIB AMAN</span>
+      </div>
+      <div class="footer-right">
+        <span class="footer-copy" data-i18n="footerNote">© 2026 MD LABIB AMAN</span>
+        <a href="#top" class="back-top" aria-label="Back to top" id="backToTop">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m18 15-6-6-6 6"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lb-close" id="lbClose" aria-label="Close photo viewer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+        </svg>
+      </button>
+      <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Previous photo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="m15 18-6-6 6-6"/>
+        </svg>
+      </button>
+      <figure class="lb-figure">
+        <img id="lbImage" src="" alt="" />
+        <figcaption class="lb-caption">
+          <span id="lbCaptionText"></span>
+          <span id="lbCounter" class="lb-counter"></span>
+        </figcaption>
+      </figure>
+      <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Next photo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="m9 18 6-6-6-6"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
