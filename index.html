@@ -13,36 +13,38 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body data-lang="both">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <!-- Atmospheric Claw-Slash Background (original dark-blue beast motif) -->
+  <!-- Atmospheric Claw-Slash Background (refined blood-red crimson motif) -->
   <div class="bg-emblem-layer" aria-hidden="true">
     <svg class="claw-bg" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
       <defs>
-        <linearGradient id="clawGradMain" x1="0" y1="0" x2="0.2" y2="1">
-          <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55" />
-          <stop offset="48%" stop-color="#2563eb" stop-opacity="0.32" />
-          <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
-        </linearGradient>
-        <linearGradient id="clawGradSoft" x1="0" y1="0" x2="0.1" y2="1">
-          <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.4" />
-          <stop offset="60%" stop-color="#1d4ed8" stop-opacity="0.16" />
+        <linearGradient id="clawGradMain" x1="0" y1="0" x2="0.18" y2="1">
+          <stop offset="0%" stop-color="#f87171" stop-opacity="0.52" />
+          <stop offset="35%" stop-color="#dc2626" stop-opacity="0.46" />
+          <stop offset="72%" stop-color="#7f1d1d" stop-opacity="0.28" />
           <stop offset="100%" stop-color="#030712" stop-opacity="0" />
         </linearGradient>
-        <filter id="clawBlur" x="-20%" y="-20%" width="140%" height="140%">
-          <feGaussianBlur stdDeviation="14" />
+        <linearGradient id="clawGradSoft" x1="0" y1="0" x2="0.12" y2="1">
+          <stop offset="0%" stop-color="#ef4444" stop-opacity="0.38" />
+          <stop offset="48%" stop-color="#991b1b" stop-opacity="0.28" />
+          <stop offset="100%" stop-color="#030712" stop-opacity="0" />
+        </linearGradient>
+        <filter id="clawBlur" x="-25%" y="-25%" width="150%" height="150%">
+          <feGaussianBlur stdDeviation="20" />
         </filter>
       </defs>
-      <ellipse cx="430" cy="360" rx="260" ry="280" fill="#1d4ed8" opacity="0.14" filter="url(#clawBlur)" />
-      <path d="M236 78 C210 102, 232 140, 224 186 C214 242, 186 290, 206 382 C226 474, 240 562, 208 692 L222 710 C272 586, 266 472, 250 370 C236 286, 266 226, 276 164 C282 126, 294 98, 272 74 Z" fill="url(#clawGradSoft)" />
-      <path d="M388 42 C356 76, 378 134, 368 192 C356 264, 326 322, 344 430 C362 538, 372 628, 340 756 L356 774 C410 644, 412 526, 396 410 C384 316, 418 248, 428 176 C434 128, 452 84, 422 40 Z" fill="url(#clawGradMain)" />
-      <path d="M542 96 C518 122, 536 168, 528 214 C518 272, 496 318, 514 406 C530 486, 540 566, 514 674 L528 690 C574 584, 574 484, 558 394 C544 316, 574 260, 582 200 C588 158, 602 122, 574 92 Z" fill="url(#clawGradSoft)" />
-      <path d="M298 180 L314 148 L302 252 Z" fill="#38bdf8" opacity="0.22" />
-      <path d="M462 214 L484 172 L468 308 Z" fill="#60a5fa" opacity="0.22" />
-      <path d="M188 418 L200 374 L208 468 Z" fill="#38bdf8" opacity="0.16" />
+      <ellipse cx="408" cy="368" rx="235" ry="260" fill="#991b1b" opacity="0.2" filter="url(#clawBlur)" />
+      <!-- Refined 3-slash crimson emblem -->
+      <path d="M250 102 C228 126, 246 164, 238 206 C230 258, 206 306, 222 390 C238 474, 248 554, 224 666 L236 680 C276 572, 272 470, 258 378 C246 302, 270 246, 278 188 C284 152, 294 124, 276 100 Z" fill="url(#clawGradSoft)" />
+      <path d="M392 64 C364 98, 384 152, 376 208 C366 276, 340 332, 354 432 C370 532, 378 614, 350 726 L364 742 C412 626, 412 518, 398 412 C386 326, 416 262, 424 194 C430 148, 444 106, 418 64 Z" fill="url(#clawGradMain)" />
+      <path d="M532 118 C512 144, 526 186, 520 228 C512 282, 492 326, 508 406 C522 480, 530 552, 508 648 L520 662 C558 568, 558 478, 544 396 C532 326, 558 272, 564 216 C570 176, 582 142, 558 116 Z" fill="url(#clawGradSoft)" />
+      <!-- Subtle crimson tear accents -->
+      <path d="M310 198 L322 170 L314 256 Z" fill="#dc2626" opacity="0.22" />
+      <path d="M462 232 L478 196 L466 306 Z" fill="#ef4444" opacity="0.2" />
     </svg>
   </div>
 
@@ -52,9 +54,9 @@
       <a href="#top" class="brand" id="brandLink" aria-label="MD Labib Aman home">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 32 32" fill="none">
-            <path d="M9 5c-1.4 3.4-.3 7.2-.9 11-.6 3.5.3 7.1-1.3 11.2 2.4-3.3 3.4-7.1 3.7-11.2.2-3.7 1.3-7.3.6-11H9Z" fill="currentColor" opacity="0.82"/>
-            <path d="M16 3c-1.6 4.1-.4 8.5-1.1 13-.6 4.1.4 8.3-1.4 13.2 2.8-3.9 3.9-8.3 4.2-13.2.3-4.3 1.5-8.6.6-13H16Z" fill="#38bdf8"/>
-            <path d="M23 6c-1.3 3.2-.2 6.8-.8 10.4-.5 3.3.3 6.7-1.1 10.6 2.2-3.1 3.2-6.7 3.4-10.6.2-3.5 1.2-6.9.5-10.4H23Z" fill="currentColor" opacity="0.82"/>
+            <path d="M9.5 6c-1.2 3.1-.3 6.6-.8 10.1-.5 3.3.3 6.5-1.1 10.3 2.1-3 3-6.5 3.2-10.3.2-3.4 1.1-6.7.5-10.1H9.5Z" fill="#b91c1c" opacity="0.92"/>
+            <path d="M16 4c-1.4 3.8-.3 7.8-.9 12-.5 3.8.3 7.6-1.2 12.1 2.4-3.5 3.4-7.6 3.7-12.1.3-4 1.3-7.9.5-12H16Z" fill="#ef4444"/>
+            <path d="M22.5 7c-1.1 2.9-.2 6.2-.7 9.5-.4 3.1.2 6.1-1 9.7 1.9-2.8 2.8-6.1 3-9.7.2-3.2 1-6.3.4-9.5h-1.7Z" fill="#b91c1c" opacity="0.92"/>
           </svg>
         </span>
         <span class="brand-name">MD LABIB AMAN</span>
@@ -473,6 +475,6 @@
   <!-- Toast -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>
