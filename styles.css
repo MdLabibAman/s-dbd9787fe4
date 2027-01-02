@@ -64,11 +64,11 @@ body {
 }
 
 .claw-bg {
-  width: min(88vw, 760px);
+  width: min(82vw, 680px);
   height: auto;
-  transform: translate(8%, -4%) rotate(-6deg);
-  opacity: 0.74;
-  filter: drop-shadow(0 0 42px rgba(37, 99, 235, 0.18));
+  transform: translate(6%, -3%) rotate(-5deg);
+  opacity: 0.72;
+  filter: drop-shadow(0 0 38px rgba(185, 28, 28, 0.28));
 }
 
 main,
@@ -185,10 +185,10 @@ button {
   width: 34px;
   height: 34px;
   border-radius: 10px;
-  background: rgba(10, 22, 46, 0.92);
-  border: 1px solid var(--border-strong);
-  color: var(--blue-pale);
-  box-shadow: inset 0 0 14px rgba(56, 189, 248, 0.14);
+  background: rgba(24, 10, 18, 0.92);
+  border: 1px solid rgba(220, 38, 38, 0.42);
+  color: #f87171;
+  box-shadow: inset 0 0 14px rgba(185, 28, 28, 0.22);
 }
 
 .brand-mark svg {
