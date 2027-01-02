@@ -6,7 +6,7 @@
   <title>MD LABIB AMAN — Personal Website</title>
   <meta name="description" content="Personal website of MD LABIB AMAN, HSC Batch 27 student at Cantonment Public School and College Saidpur. Mocked for the weight, called a failure — still unbothered." />
   <meta name="robots" content="noindex, nofollow" />
-  <meta name="theme-color" content="#060D1A" />
+  <meta name="theme-color" content="#030712" />
   <meta property="og:title" content="MD LABIB AMAN" />
   <meta property="og:description" content="Student · HSC (Batch 27) — Mocked for the weight, called a failure — still unbothered." />
   <meta property="og:type" content="profile" />
@@ -18,11 +18,45 @@
 <body data-lang="both">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
+  <!-- Atmospheric Claw-Slash Background (original dark-blue beast motif) -->
+  <div class="bg-emblem-layer" aria-hidden="true">
+    <svg class="claw-bg" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="clawGradMain" x1="0" y1="0" x2="0.2" y2="1">
+          <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55" />
+          <stop offset="48%" stop-color="#2563eb" stop-opacity="0.32" />
+          <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+        </linearGradient>
+        <linearGradient id="clawGradSoft" x1="0" y1="0" x2="0.1" y2="1">
+          <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.4" />
+          <stop offset="60%" stop-color="#1d4ed8" stop-opacity="0.16" />
+          <stop offset="100%" stop-color="#030712" stop-opacity="0" />
+        </linearGradient>
+        <filter id="clawBlur" x="-20%" y="-20%" width="140%" height="140%">
+          <feGaussianBlur stdDeviation="14" />
+        </filter>
+      </defs>
+      <ellipse cx="430" cy="360" rx="260" ry="280" fill="#1d4ed8" opacity="0.14" filter="url(#clawBlur)" />
+      <path d="M236 78 C210 102, 232 140, 224 186 C214 242, 186 290, 206 382 C226 474, 240 562, 208 692 L222 710 C272 586, 266 472, 250 370 C236 286, 266 226, 276 164 C282 126, 294 98, 272 74 Z" fill="url(#clawGradSoft)" />
+      <path d="M388 42 C356 76, 378 134, 368 192 C356 264, 326 322, 344 430 C362 538, 372 628, 340 756 L356 774 C410 644, 412 526, 396 410 C384 316, 418 248, 428 176 C434 128, 452 84, 422 40 Z" fill="url(#clawGradMain)" />
+      <path d="M542 96 C518 122, 536 168, 528 214 C518 272, 496 318, 514 406 C530 486, 540 566, 514 674 L528 690 C574 584, 574 484, 558 394 C544 316, 574 260, 582 200 C588 158, 602 122, 574 92 Z" fill="url(#clawGradSoft)" />
+      <path d="M298 180 L314 148 L302 252 Z" fill="#38bdf8" opacity="0.22" />
+      <path d="M462 214 L484 172 L468 308 Z" fill="#60a5fa" opacity="0.22" />
+      <path d="M188 418 L200 374 L208 468 Z" fill="#38bdf8" opacity="0.16" />
+    </svg>
+  </div>
+
   <!-- Header -->
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a href="#top" class="brand" id="brandLink" aria-label="MD Labib Aman home">
-        <span class="brand-monogram" aria-hidden="true">LA</span>
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M9 5c-1.4 3.4-.3 7.2-.9 11-.6 3.5.3 7.1-1.3 11.2 2.4-3.3 3.4-7.1 3.7-11.2.2-3.7 1.3-7.3.6-11H9Z" fill="currentColor" opacity="0.82"/>
+            <path d="M16 3c-1.6 4.1-.4 8.5-1.1 13-.6 4.1.4 8.3-1.4 13.2 2.8-3.9 3.9-8.3 4.2-13.2.3-4.3 1.5-8.6.6-13H16Z" fill="#38bdf8"/>
+            <path d="M23 6c-1.3 3.2-.2 6.8-.8 10.4-.5 3.3.3 6.7-1.1 10.6 2.2-3.1 3.2-6.7 3.4-10.6.2-3.5 1.2-6.9.5-10.4H23Z" fill="currentColor" opacity="0.82"/>
+          </svg>
+        </span>
         <span class="brand-name">MD LABIB AMAN</span>
       </a>
 
