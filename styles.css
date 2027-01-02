@@ -1,24 +1,24 @@
 :root {
-  --bg: #030712;
-  --bg-tinted: rgba(7, 15, 31, 0.72);
-  --surface: rgba(10, 21, 43, 0.82);
-  --surface-hover: rgba(14, 30, 60, 0.94);
-  --border: rgba(96, 165, 250, 0.16);
-  --border-strong: rgba(56, 189, 248, 0.34);
-  --text: #f3f8ff;
-  --text-secondary: #a1b8d8;
-  --text-muted: #6c86aa;
-  --blue: #2563eb;
-  --blue-bright: #3b82f6;
-  --sky: #38bdf8;
-  --blue-soft: #60a5fa;
-  --blue-pale: #93c5fd;
+  --bg: #090507;
+  --bg-tinted: rgba(18, 8, 12, 0.74);
+  --surface: rgba(23, 11, 15, 0.84);
+  --surface-hover: rgba(36, 15, 21, 0.94);
+  --border: rgba(248, 113, 113, 0.14);
+  --border-strong: rgba(220, 38, 38, 0.34);
+  --text: #fbf4f4;
+  --text-secondary: #ccb7bc;
+  --text-muted: #987f85;
+  --blue: #b91c1c;
+  --blue-bright: #dc2626;
+  --sky: #ef4444;
+  --blue-soft: #f87171;
+  --blue-pale: #fca5a5;
   --wa-green: #15803d;
   --wa-green-hover: #166534;
   --radius-sm: 10px;
   --radius-md: 16px;
   --radius-lg: 22px;
-  --shadow-lg: 0 28px 70px rgba(0, 4, 14, 0.72);
+  --shadow-lg: 0 28px 70px rgba(6, 1, 3, 0.76);
   --font-en: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-bn: "Hind Siliguri", "Noto Sans Bengali", "SolaimanLipi", "Kalpurush", system-ui, sans-serif;
   --max-w: 1120px;
@@ -43,9 +43,9 @@ body {
   margin: 0;
   min-height: 100vh;
   background:
-    radial-gradient(ellipse 80% 60% at 70% 10%, rgba(29, 78, 216, 0.18), transparent 62%),
-    radial-gradient(ellipse 65% 55% at 15% 88%, rgba(14, 165, 233, 0.08), transparent 60%),
-    linear-gradient(180deg, #030712 0%, #050c1d 55%, #030712 100%);
+    radial-gradient(ellipse 80% 60% at 70% 10%, rgba(153, 27, 27, 0.2), transparent 62%),
+    radial-gradient(ellipse 65% 55% at 15% 88%, rgba(127, 29, 29, 0.12), transparent 60%),
+    linear-gradient(180deg, #090507 0%, #11070a 55%, #090507 100%);
   color: var(--text);
   line-height: 1.6;
   overflow-x: hidden;
@@ -68,7 +68,7 @@ body {
   height: auto;
   transform: translate(6%, -3%) rotate(-5deg);
   opacity: 0.72;
-  filter: drop-shadow(0 0 38px rgba(185, 28, 28, 0.28));
+  filter: drop-shadow(0 0 40px rgba(185, 28, 28, 0.34));
 }
 
 main,
@@ -99,7 +99,7 @@ body[data-lang="both"] .hero-quote-bn {
   font-size: clamp(1rem, 1.8vw, 1.15rem);
   font-weight: 500;
   color: var(--text-secondary);
-  border-left-color: rgba(56, 189, 248, 0.36);
+  border-left-color: rgba(248, 113, 113, 0.42);
 }
 
 body[data-lang="both"] .bio-bn {
@@ -151,16 +151,16 @@ button {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(3, 7, 18, 0.72);
+  background: rgba(9, 5, 7, 0.74);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid rgba(96, 165, 250, 0.08);
+  border-bottom: 1px solid rgba(248, 113, 113, 0.09);
   transition: border-color 0.25s ease, background 0.25s ease;
 }
 
 .site-header.scrolled {
   border-bottom-color: var(--border);
-  background: rgba(3, 7, 18, 0.92);
+  background: rgba(9, 5, 7, 0.93);
 }
 
 .header-inner {
@@ -282,7 +282,7 @@ button {
   flex-direction: column;
   padding: 0.5rem 1.25rem 1.1rem;
   border-top: 1px solid var(--border);
-  background: #071020;
+  background: #10070a;
 }
 
 .nav-mobile[hidden] {
@@ -294,7 +294,7 @@ button {
   font-size: 0.98rem;
   font-weight: 500;
   color: var(--text-secondary);
-  border-bottom: 1px solid rgba(148, 197, 255, 0.06);
+  border-bottom: 1px solid rgba(248, 113, 113, 0.08);
 }
 
 .mobile-link:last-child {
@@ -315,7 +315,7 @@ button {
   width: 620px;
   height: 620px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(37, 99, 235, 0.19) 0%, rgba(12, 23, 42, 0.06) 45%, transparent 72%);
+  background: radial-gradient(circle, rgba(185, 28, 28, 0.22) 0%, rgba(69, 10, 10, 0.08) 45%, transparent 72%);
   pointer-events: none;
 }
 
@@ -358,7 +358,7 @@ button {
   line-height: 1.04;
   letter-spacing: -0.03em;
   color: var(--text);
-  text-shadow: 0 8px 34px rgba(3, 7, 18, 0.65);
+  text-shadow: 0 8px 34px rgba(8, 2, 4, 0.72);
 }
 
 .hero-quote-wrap {
@@ -373,7 +373,7 @@ button {
   font-size: clamp(1.08rem, 2vw, 1.28rem);
   font-weight: 500;
   line-height: 1.55;
-  color: #e0f2fe;
+  color: #fee2e2;
 }
 
 .hero-quote-bn {
@@ -417,14 +417,14 @@ button {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  background: linear-gradient(135deg, #b91c1c 0%, #991b1b 100%);
   color: #ffffff;
-  box-shadow: 0 10px 28px rgba(37, 99, 235, 0.34);
+  box-shadow: 0 10px 28px rgba(153, 27, 27, 0.36);
 }
 
 .btn-primary:hover {
-  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
-  box-shadow: 0 14px 34px rgba(56, 189, 248, 0.28);
+  background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+  box-shadow: 0 14px 34px rgba(220, 38, 38, 0.32);
 }
 
 .btn-secondary {
@@ -435,7 +435,7 @@ button {
 
 .btn-secondary:hover {
   background: var(--surface-hover);
-  border-color: rgba(147, 197, 253, 0.4);
+  border-color: rgba(248, 113, 113, 0.46);
 }
 
 .btn-ghost {
@@ -447,7 +447,7 @@ button {
 .btn-ghost:hover {
   color: var(--text);
   border-color: var(--border-strong);
-  background: rgba(12, 23, 42, 0.65);
+  background: rgba(28, 12, 16, 0.68);
 }
 
 /* Portrait Frame */
@@ -473,7 +473,7 @@ button {
 
 .portrait-frame:hover {
   transform: translateY(-3px);
-  border-color: rgba(147, 197, 253, 0.38);
+  border-color: rgba(248, 113, 113, 0.44);
 }
 
 .portrait-frame img {
@@ -500,13 +500,13 @@ button {
   justify-content: space-between;
   gap: 0.75rem;
   padding: 2.8rem 1.2rem 1.05rem;
-  background: linear-gradient(to top, rgba(4, 9, 20, 0.92) 0%, rgba(4, 9, 20, 0.45) 55%, transparent 100%);
+  background: linear-gradient(to top, rgba(9, 4, 6, 0.92) 0%, rgba(9, 4, 6, 0.45) 55%, transparent 100%);
 }
 
 .caption-name {
   font-size: 0.95rem;
   font-weight: 700;
-  color: #f8fbff;
+  color: #fff5f5;
 }
 
 .caption-tag {
@@ -525,8 +525,8 @@ button {
   background: var(--bg-tinted);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  border-top: 1px solid rgba(96, 165, 250, 0.12);
-  border-bottom: 1px solid rgba(96, 165, 250, 0.12);
+  border-top: 1px solid rgba(248, 113, 113, 0.12);
+  border-bottom: 1px solid rgba(248, 113, 113, 0.12);
 }
 
 .section-head {
@@ -575,7 +575,7 @@ button {
   overflow: hidden;
   background: var(--surface);
   aspect-ratio: 4 / 5;
-  box-shadow: 0 18px 42px rgba(0, 4, 14, 0.35);
+  box-shadow: 0 18px 42px rgba(6, 1, 3, 0.42);
 }
 
 .media-btn img {
@@ -598,7 +598,7 @@ button {
   margin: 0;
   font-size: 1.04rem;
   line-height: 1.75;
-  color: #d7e5f8;
+  color: #ede0e2;
 }
 
 .bio-text strong {
@@ -678,7 +678,7 @@ button {
   top: 22px;
   bottom: 22px;
   width: 2px;
-  background: linear-gradient(to bottom, var(--blue-bright), rgba(148, 197, 255, 0.16));
+  background: linear-gradient(to bottom, var(--blue-bright), rgba(248, 113, 113, 0.16));
 }
 
 .edu-item {
@@ -694,14 +694,14 @@ button {
   height: 16px;
   border-radius: 50%;
   background: var(--bg-tinted);
-  border: 2px solid rgba(148, 197, 255, 0.45);
+  border: 2px solid rgba(248, 113, 113, 0.45);
   z-index: 1;
 }
 
 .edu-item.edu-current .edu-dot {
   background: var(--blue-bright);
-  border-color: #dbeafe;
-  box-shadow: 0 0 0 5px rgba(59, 130, 246, 0.18);
+  border-color: #fee2e2;
+  box-shadow: 0 0 0 5px rgba(220, 38, 38, 0.22);
 }
 
 .edu-card {
@@ -713,8 +713,8 @@ button {
 }
 
 .edu-item.edu-current .edu-card {
-  border-color: rgba(96, 165, 250, 0.34);
-  background: linear-gradient(135deg, rgba(16, 32, 58, 0.92) 0%, var(--surface) 100%);
+  border-color: rgba(220, 38, 38, 0.38);
+  background: linear-gradient(135deg, rgba(44, 14, 20, 0.92) 0%, var(--surface) 100%);
 }
 
 .edu-card:hover {
@@ -741,9 +741,9 @@ button {
 .edu-status {
   font-size: 0.75rem;
   font-weight: 600;
-  color: #dbeafe;
-  background: rgba(37, 99, 235, 0.28);
-  border: 1px solid rgba(96, 165, 250, 0.35);
+  color: #fee2e2;
+  background: rgba(153, 27, 27, 0.34);
+  border: 1px solid rgba(248, 113, 113, 0.36);
   padding: 0.2rem 0.65rem;
   border-radius: 999px;
 }
@@ -752,7 +752,7 @@ button {
   font-size: 0.76rem;
   font-weight: 600;
   color: var(--text-secondary);
-  background: rgba(148, 197, 255, 0.08);
+  background: rgba(248, 113, 113, 0.09);
   border: 1px solid var(--border);
   padding: 0.18rem 0.6rem;
   border-radius: 999px;
@@ -824,7 +824,7 @@ button {
   position: absolute;
   inset: auto 0 0 0;
   padding: 2.2rem 1rem 0.9rem;
-  background: linear-gradient(to top, rgba(4, 9, 20, 0.88) 0%, transparent 100%);
+  background: linear-gradient(to top, rgba(9, 4, 6, 0.9) 0%, transparent 100%);
   opacity: 0;
   transition: opacity 0.25s ease;
 }
@@ -837,7 +837,7 @@ button {
 .gallery-cap-title {
   font-size: 0.88rem;
   font-weight: 600;
-  color: #f0f6ff;
+  color: #fdf2f2;
 }
 
 /* Contact */
@@ -884,7 +884,7 @@ button {
   width: 42px;
   height: 42px;
   border-radius: 12px;
-  background: rgba(37, 99, 235, 0.14);
+  background: rgba(185, 28, 28, 0.18);
   color: var(--blue-pale);
   flex-shrink: 0;
 }
@@ -989,7 +989,7 @@ button {
   width: 42px;
   height: 42px;
   border-radius: 12px;
-  background: rgba(59, 130, 246, 0.13);
+  background: rgba(185, 28, 28, 0.18);
   color: var(--blue-pale);
   flex-shrink: 0;
 }
@@ -1039,7 +1039,7 @@ button {
 .site-footer {
   padding: 1.8rem 0;
   border-top: 1px solid var(--border);
-  background: rgba(3, 7, 18, 0.86);
+  background: rgba(9, 5, 7, 0.88);
 }
 
 .footer-inner {
@@ -1122,7 +1122,7 @@ button {
 .lightbox-backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(3, 8, 18, 0.92);
+  background: rgba(8, 3, 5, 0.93);
   backdrop-filter: blur(8px);
 }
 
@@ -1181,7 +1181,7 @@ button {
   height: 42px;
   border-radius: 50%;
   border: 1px solid var(--border-strong);
-  background: rgba(12, 23, 42, 0.9);
+  background: rgba(26, 11, 15, 0.92);
   color: var(--text);
 }
 
@@ -1198,7 +1198,7 @@ button {
   height: 42px;
   border-radius: 50%;
   border: 1px solid var(--border-strong);
-  background: rgba(12, 23, 42, 0.85);
+  background: rgba(26, 11, 15, 0.88);
   color: var(--text);
   flex-shrink: 0;
   transition: background 0.2s ease;
@@ -1219,12 +1219,12 @@ button {
   z-index: 600;
   padding: 0.65rem 1.15rem;
   border-radius: 999px;
-  background: #102446;
-  border: 1px solid rgba(147, 197, 253, 0.35);
-  color: #f0f6ff;
+  background: #2b1016;
+  border: 1px solid rgba(248, 113, 113, 0.38);
+  color: #fdf2f2;
   font-size: 0.86rem;
   font-weight: 600;
-  box-shadow: 0 12px 30px rgba(0, 4, 14, 0.55);
+  box-shadow: 0 12px 30px rgba(6, 1, 3, 0.6);
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.22s ease, transform 0.22s ease;
